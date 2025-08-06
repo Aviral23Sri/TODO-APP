@@ -1,0 +1,155 @@
+body {
+  background: #f6f8fc;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  margin: 0;
+  min-height: 100vh;
+  background-image: url("assets/images/background-img.jpg");
+  background-size: cover;        
+  background-repeat: no-repeat;   
+  background-position: center;    
+}
+
+.container {
+  max-width: 440px;
+  margin: 44px auto 0 auto;
+  background: #e6e6e6;
+  border-radius: 18px;
+  box-shadow: 0 8px 32px rgba(80,94,168,0.09);
+  padding: 42px 34px 28px 34px;
+}
+.container:hover{
+  box-shadow: 0 4px 8px #d9d9d9;
+}
+
+h1 {
+  margin: 0 0 32px 0;
+  text-align: center;
+  font-size: 2.4rem;
+  color: #2a3149;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+/* ----- Input Section ----- */
+.input-section {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 30px;
+  margin-right: 30px;
+}
+
+.input-text {
+  padding: 10px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  width: 400px;
+}
+
+button {
+  padding: 10px 20px;
+  font-size: 16px;
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #45a049;
+}
+
+
+
+/* ----- ToDo List ----- */
+ul {
+  padding: 0;
+  list-style: none;
+  margin: 0;
+}
+
+/* ----- ToDo Items ----- */
+li {
+  display: flex;
+  align-items: center;
+  margin-bottom: 16px;
+  background: #f2f4fa;
+  border-radius: 8px;
+  padding: 15px 16px;
+  box-shadow: 0 2px 8px rgba(200,210,230,0.05);
+}
+
+input[type="checkbox"] {
+  width: 22px;
+  height: 22px;
+  accent-color: #6c78fa;
+  margin-right: 14px;
+}
+
+li span {
+  flex-grow: 1;
+  font-size: 1.13rem;
+  color: #43485a;
+  cursor: pointer;
+}
+
+li .line-through {
+  text-decoration: line-through;
+  color: #aab3be;
+}
+
+/* Edit input */
+li input[type="text"] {
+  margin-right: 8px;
+  padding: 7px 12px;
+  border-radius: 6px;
+  border: 1.5px solid #e0e5f1;
+  background: #fff;
+  font-size: 1.07rem;
+}
+
+/* Buttons alignment and style */
+li .edit-btn, li .delete-btn {
+  margin-left: 10px;
+  padding: 6px 18px;
+  border-radius: 6px;
+  border: none;
+  font-size: 0.97rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.18s;
+}
+
+li .edit-btn {
+  background: #ffd060;
+  color: #574500;
+}
+
+li .edit-btn:hover {
+  background: #fbc02d;
+}
+
+li .delete-btn {
+  background: #ff6b6b;
+  color: #fff;
+}
+
+li .delete-btn:hover {
+  background: #e63946;
+}
+
+/* Responsive for mobile */
+@media (max-width: 500px) {
+  .container {
+    padding: 18px 6px 12px 6px;
+  }
+  .input-section input[type="text"] {
+    font-size: 0.95rem;
+  }
+  li {
+    font-size: 0.9rem;
+    padding: 10px 5px;
+  }
+}
